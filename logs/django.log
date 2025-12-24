@@ -1,0 +1,1033 @@
+INFO 2025-12-21 13:48:07,244 autoreload 12656 58012 Watching for file changes with StatReloader
+INFO 2025-12-21 13:48:52,662 autoreload 52560 59032 Watching for file changes with StatReloader
+INFO 2025-12-21 13:50:12,673 autoreload 52560 59032 E:\PunchMosBoard\Lib\site-packages\rest_framework\settings.py changed, reloading.
+INFO 2025-12-21 13:50:13,981 autoreload 49728 53776 Watching for file changes with StatReloader
+INFO 2025-12-21 13:50:26,918 autoreload 54260 52292 Watching for file changes with StatReloader
+INFO 2025-12-21 13:50:59,504 autoreload 54260 52292 E:\PunchMosBoard\Lib\site-packages\django\conf\global_settings.py changed, reloading.
+INFO 2025-12-21 13:51:00,747 autoreload 49184 11136 Watching for file changes with StatReloader
+INFO 2025-12-21 13:52:07,951 autoreload 59344 59428 Watching for file changes with StatReloader
+INFO 2025-12-21 13:53:59,222 autoreload 50720 34092 Watching for file changes with StatReloader
+INFO 2025-12-21 13:55:57,228 autoreload 35084 52620 Watching for file changes with StatReloader
+INFO 2025-12-21 14:11:49,965 autoreload 55880 57412 Watching for file changes with StatReloader
+INFO 2025-12-21 14:11:52,867 basehttp 55880 7848 "GET / HTTP/1.1" 301 0
+INFO 2025-12-21 14:11:52,885 basehttp 55880 48996 code 400, message Bad request version ('\x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x93ºº\x00\x00\x00\x17\x00\x00\x00\x12\x00\x00\x00-\x00\x02\x01\x01\x00')
+ERROR 2025-12-21 14:11:52,886 basehttp 55880 48996 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:11:52,889 basehttp 55880 50524 code 400, message Bad request version ('\x00\x02\x01\x00DÍ\x00\x05\x00\x03\x02h2\x00')
+ERROR 2025-12-21 14:11:52,889 basehttp 55880 50524 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:11:56,357 basehttp 55880 38480 code 400, message Bad request version ('::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06S::\x00\x00\x00+\x00\x07\x06úú\x03\x04\x03\x03\x00\x1b\x00\x03\x02\x00\x02\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00#\x00\x00\x00\x12\x00\x00\x00')
+ERROR 2025-12-21 14:11:56,358 basehttp 55880 38480 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:11:56,359 basehttp 55880 59692 code 400, message Bad request version ('L\x9c6)39\x89n³Ôã+³P®\x8aEÊ')
+INFO 2025-12-21 14:11:56,360 basehttp 55880 48972 code 400, message Bad request version ('Ý0ù&\x03\x8b¨{ºÐ\x06ËfmÚ·ë©>')
+ERROR 2025-12-21 14:11:56,360 basehttp 55880 59692 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:11:56,361 basehttp 55880 48972 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:11:56,362 basehttp 55880 60032 code 400, message Bad request version ('F<QUY')
+ERROR 2025-12-21 14:11:56,363 basehttp 55880 60032 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:12:01,125 basehttp 55880 50084 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06à\x01\x00\x06Ü\x03\x03Í¬çÿL%ºà\x05R5è')
+ERROR 2025-12-21 14:12:01,127 basehttp 55880 50084 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:12:01,128 basehttp 55880 52804 code 400, message Bad request version ('\x90£r\x81áU')
+ERROR 2025-12-21 14:12:01,129 basehttp 55880 52804 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:12:21,945 autoreload 55880 57412 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:12:23,243 autoreload 60312 44804 Watching for file changes with StatReloader
+INFO 2025-12-21 14:12:26,402 autoreload 59832 41308 Watching for file changes with StatReloader
+INFO 2025-12-21 14:12:28,757 basehttp 59832 17380 code 400, message Bad request version ('Xs]\xadZ')
+ERROR 2025-12-21 14:12:28,758 basehttp 59832 17380 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:12:28,760 basehttp 59832 43408 code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00-\x00\x02\x01\x01\x00')
+ERROR 2025-12-21 14:12:28,761 basehttp 59832 43408 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:12:57,955 autoreload 60368 55696 Watching for file changes with StatReloader
+INFO 2025-12-21 14:13:00,121 basehttp 60368 50084 code 400, message Bad request syntax ('\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03þ¡\x18¾d\x8a)\x08Í·d0²¬KY\x98Ø\x12')
+ERROR 2025-12-21 14:13:00,122 basehttp 60368 50084 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:13:00,124 basehttp 60368 57320 code 400, message Bad request version ('\\')
+ERROR 2025-12-21 14:13:00,125 basehttp 60368 57320 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:13:44,112 basehttp 60368 57256 code 400, message Bad request version ('x1\x8fU\x05ÜKË74\x16\x12°0úÛÂsü\x86)\x8aI#é\x995×v\x8a\x97MÎ¡5Ñ;F°')
+ERROR 2025-12-21 14:13:44,113 basehttp 60368 57256 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:13:44,115 basehttp 60368 43252 code 400, message Bad request version ('\x18XÃî2\x8c')
+ERROR 2025-12-21 14:13:44,115 basehttp 60368 43252 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:14:55,764 autoreload 56828 53880 Watching for file changes with StatReloader
+INFO 2025-12-21 14:14:57,999 basehttp 60368 56100 code 400, message Bad request version ('\x00\x02\x01\x00\x00\x1b\x00\x03\x02\x00\x02\x00')
+ERROR 2025-12-21 14:14:58,000 basehttp 60368 56100 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:14:58,003 basehttp 60368 52152 code 400, message Bad request version ('ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063êê\x00\x00\x00\x17\x00\x00\x00#\x00\x00\x00\x1b\x00\x03\x02\x00\x02DÍ\x00\x05\x00\x03\x02h2\x00+\x00\x07\x06ÊÊ\x03\x04\x03\x03\x00\x05\x00\x05\x01\x00\x00\x00\x00\x003\x04ï\x04í')
+ERROR 2025-12-21 14:14:58,003 basehttp 60368 52152 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:15:09,197 basehttp 60368 56928 code 400, message Bad request syntax ('\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03Ë]ùÑ¼\x17×û¡·àoì\x8f\x13\x05×Ä\x04\x84ú\x8f')
+ERROR 2025-12-21 14:15:09,198 basehttp 60368 56928 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:15:09,199 basehttp 60368 57976 code 400, message Bad request version ('Ê%³¦\x94l^Kfª\x10$@i4X\x08\x9ey´')
+ERROR 2025-12-21 14:15:09,200 basehttp 60368 57976 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:15:16,173 basehttp 60368 53588 code 400, message Bad request version ('~j\x0f;*ö\x03\x08gÇ3\x19Xªjò')
+ERROR 2025-12-21 14:15:16,174 basehttp 60368 53588 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:15:16,175 basehttp 60368 60316 code 400, message Bad request version ('\xad')
+ERROR 2025-12-21 14:15:16,176 basehttp 60368 60316 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:15:36,101 basehttp 60368 3332 code 400, message Bad request version ('=e\x00\x17\x00\x00\x00+\x00\x07\x06jj\x03\x04\x03\x03\x00\x12\x00\x00\x00')
+ERROR 2025-12-21 14:15:36,102 basehttp 60368 3332 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:15:36,103 basehttp 60368 59136 code 400, message Bad request version ('::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06s**\x00\x00\x00')
+ERROR 2025-12-21 14:15:36,104 basehttp 60368 59136 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:17:03,303 basehttp 60368 58236 code 400, message Bad request version ('\x00\x02\x01\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x17\x00\x00\x003\x04ï\x04í')
+ERROR 2025-12-21 14:17:03,303 basehttp 60368 58236 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:17:03,305 basehttp 60368 26572 code 400, message Bad request syntax ('\x16\x03\x01\x06à\x01\x00\x06Ü\x03\x03!\x91')
+ERROR 2025-12-21 14:17:03,305 basehttp 60368 26572 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:17:14,333 basehttp 60368 51292 code 400, message Bad request version ('\x81¥P\x17üæ¢')
+ERROR 2025-12-21 14:17:14,334 basehttp 60368 51292 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:17:14,335 basehttp 60368 37780 code 400, message Bad request version ('\x02h2\x08http/1.1DÍ\x00\x05\x00\x03\x02h2ÿ\x01\x00\x01\x00\x00')
+ERROR 2025-12-21 14:17:14,335 basehttp 60368 37780 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:19:00,910 autoreload 52688 59400 Watching for file changes with StatReloader
+INFO 2025-12-21 14:19:03,102 basehttp 52688 45996 code 400, message Bad request version ('³\x89ãâ\x96D%')
+ERROR 2025-12-21 14:19:03,103 basehttp 52688 45996 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:19:03,107 basehttp 52688 59424 code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06JJ\x03\x04\x03\x03\x00#\x00\x00\x003\x04ï\x04í\x9a\x9a\x00\x01\x00\x11ì\x04Àþ÷¼zp°çøh')
+ERROR 2025-12-21 14:19:03,107 basehttp 52688 59424 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:19:53,374 basehttp 52688 40304 code 400, message Bad request version ('=')
+ERROR 2025-12-21 14:19:53,375 basehttp 52688 40304 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:19:53,377 basehttp 52688 54728 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06à\x01\x00\x06Ü\x03\x03')
+ERROR 2025-12-21 14:19:53,377 basehttp 52688 54728 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:20:26,201 autoreload 52688 59400 E:\PunchMosBoard\Lib\site-packages\django\apps\registry.py changed, reloading.
+INFO 2025-12-21 14:21:13,800 autoreload 58768 11116 Watching for file changes with StatReloader
+INFO 2025-12-21 14:21:40,435 autoreload 49876 39544 Watching for file changes with StatReloader
+INFO 2025-12-21 14:23:21,645 autoreload 52860 60232 Watching for file changes with StatReloader
+INFO 2025-12-21 14:23:27,345 basehttp 52860 47056 code 400, message Bad request version ('ÚÚ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Sªª\x00\x00\x003\x04ï\x04íúú\x00\x01\x00\x11ì\x04ÀD+x\x99à\x11nâP')
+ERROR 2025-12-21 14:23:27,345 basehttp 52860 47056 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:23:27,363 basehttp 52860 30904 code 400, message Bad request version ('39)Ð')
+ERROR 2025-12-21 14:23:27,363 basehttp 52860 30904 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+WARNING 2025-12-21 14:24:30,555 basehttp 52860 59076 "GET / HTTP/1.1" 404 2331
+WARNING 2025-12-21 14:24:30,810 basehttp 52860 59076 "GET /favicon.ico HTTP/1.1" 404 2382
+INFO 2025-12-21 14:24:48,753 autoreload 52860 60232 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:24:52,214 autoreload 10768 28688 Watching for file changes with StatReloader
+INFO 2025-12-21 14:24:56,069 basehttp 10768 51308 "GET / HTTP/1.1" 301 0
+INFO 2025-12-21 14:24:56,075 basehttp 10768 36228 code 400, message Bad request version ('\x03\x0fäpqèb¶âc\xad')
+ERROR 2025-12-21 14:24:56,076 basehttp 10768 36228 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:24:56,078 basehttp 10768 19980 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03')
+ERROR 2025-12-21 14:24:56,079 basehttp 10768 19980 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:03,808 basehttp 10768 56992 code 400, message Bad request version ('\x00\x02\x01\x00\x00+\x00\x07\x06ÊÊ\x03\x04\x03\x03\x00\x05\x00\x05\x01\x00\x00\x00\x00ÿ\x01\x00\x01\x00\x00')
+ERROR 2025-12-21 14:25:03,808 basehttp 10768 56992 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:03,810 basehttp 10768 59160 code 400, message Bad request version ('`æ\x95\x99GU¥\x1b\x87«K+\x15»+·\x9f\x8b\x93Ä\x19µ;;s\x90b¾\x81åx\x02Ô)\x13ÂJ¬Ñ')
+ERROR 2025-12-21 14:25:03,810 basehttp 10768 59160 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:10,384 basehttp 10768 48024 "GET / HTTP/1.1" 301 0
+INFO 2025-12-21 14:25:10,386 basehttp 10768 58904 code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00')
+ERROR 2025-12-21 14:25:10,386 basehttp 10768 58904 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:10,388 basehttp 10768 38332 code 400, message Bad request version ('òö\x86')
+ERROR 2025-12-21 14:25:10,389 basehttp 10768 38332 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:23,803 basehttp 10768 25860 "GET / HTTP/1.1" 301 0
+INFO 2025-12-21 14:25:23,805 basehttp 10768 59296 code 400, message Bad request version ('¤È\xadBª\x8c?,l+_º\x87ÎGÏ;\x0f½ßî\x05³Û\x92¥ÛÊÌ')
+ERROR 2025-12-21 14:25:23,806 basehttp 10768 59296 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:23,807 basehttp 10768 45704 code 400, message Bad request version ('ÈOC0È\x04Í\x17\x95\x00é¨k')
+ERROR 2025-12-21 14:25:23,808 basehttp 10768 45704 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:47,483 autoreload 10768 28688 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:25:48,637 autoreload 53408 56312 Watching for file changes with StatReloader
+INFO 2025-12-21 14:25:52,967 autoreload 28980 39836 Watching for file changes with StatReloader
+INFO 2025-12-21 14:25:55,488 basehttp 28980 56992 code 400, message Bad request version ('\x02h2\x08http/1.1\x00-\x00\x02\x01\x01\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00')
+ERROR 2025-12-21 14:25:55,490 basehttp 28980 56992 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:25:55,491 basehttp 28980 47332 code 400, message Bad request version ('L\x8dz,~b(')
+ERROR 2025-12-21 14:25:55,492 basehttp 28980 47332 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+WARNING 2025-12-21 14:26:03,274 basehttp 28980 59160 "GET / HTTP/1.1" 404 2331
+INFO 2025-12-21 14:26:33,288 autoreload 28980 39836 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:26:36,939 autoreload 58552 56476 Watching for file changes with StatReloader
+WARNING 2025-12-21 14:26:38,872 basehttp 58552 57184 "GET / HTTP/1.1" 404 2331
+INFO 2025-12-21 14:26:45,153 autoreload 58552 56476 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:26:49,234 autoreload 58392 59020 Watching for file changes with StatReloader
+INFO 2025-12-21 14:26:51,197 basehttp 58392 56776 "GET / HTTP/1.1" 301 0
+INFO 2025-12-21 14:26:51,205 basehttp 58392 14868 code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00+\x00\x07\x06**\x03\x04\x03\x03\x00\x12\x00\x00\x00')
+ERROR 2025-12-21 14:26:51,206 basehttp 58392 14868 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:26:51,207 basehttp 58392 29420 code 400, message Bad request version ('úú\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06SÊÊ\x00\x00\x00\x12\x00\x00\x00')
+ERROR 2025-12-21 14:26:51,208 basehttp 58392 29420 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:27:09,224 autoreload 58392 59020 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:27:10,374 autoreload 18168 13092 Watching for file changes with StatReloader
+INFO 2025-12-21 14:27:13,723 autoreload 59428 50556 Watching for file changes with StatReloader
+INFO 2025-12-21 14:27:16,563 basehttp 59428 54076 code 400, message Bad request version ('bT\x89@ñ¤ý\x8ew1\x96bDù/\x9d\x9cÔ')
+ERROR 2025-12-21 14:27:16,564 basehttp 59428 54076 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:27:16,566 basehttp 59428 59224 code 400, message Bad request version ('Úæ^råy(U·lÃq,Jk<Âºs;(©"¶+ñ¢"¶Q1\x83À\x90,;4åV¥')
+ERROR 2025-12-21 14:27:16,567 basehttp 59428 59224 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:28:08,844 autoreload 59428 50556 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:28:10,056 autoreload 51348 58848 Watching for file changes with StatReloader
+INFO 2025-12-21 14:28:14,301 autoreload 2688 51584 Watching for file changes with StatReloader
+INFO 2025-12-21 14:28:16,056 basehttp 2688 56664 code 400, message Bad request version ('\x07I\x9e(J¿´Ç\x84Ù\x9ek#Pæ\x87æ\x02\x9743ß\x8aæ¡Å%J')
+ERROR 2025-12-21 14:28:16,057 basehttp 2688 56664 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:28:16,059 basehttp 2688 60236 code 400, message Bad request version ('\x00\x02\x01\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00')
+ERROR 2025-12-21 14:28:16,059 basehttp 2688 60236 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:28:24,496 autoreload 2688 51584 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:28:25,624 autoreload 58016 49316 Watching for file changes with StatReloader
+INFO 2025-12-21 14:28:39,154 autoreload 58652 50908 Watching for file changes with StatReloader
+INFO 2025-12-21 14:28:41,719 basehttp 58652 52356 code 400, message Bad request version ('å°awô\x98ü\\\x16\x93\x83Äþ\x87')
+ERROR 2025-12-21 14:28:41,720 basehttp 58652 52356 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:28:41,722 basehttp 58652 19980 code 400, message Bad request version ('jj\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063JJ\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00\x12\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00')
+ERROR 2025-12-21 14:28:41,723 basehttp 58652 19980 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:28:46,428 basehttp 58652 50556 code 400, message Bad request version ('Ã\x05')
+ERROR 2025-12-21 14:28:46,428 basehttp 58652 50556 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:28:46,430 basehttp 58652 28308 code 400, message Bad request version ('\x91')
+ERROR 2025-12-21 14:28:46,430 basehttp 58652 28308 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:29:26,776 autoreload 58652 50908 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:29:30,275 autoreload 59352 60244 Watching for file changes with StatReloader
+INFO 2025-12-21 14:29:32,708 basehttp 59352 36096 code 400, message Bad request version ('\x02h2\x08http/1.1\x00#\x00\x00\x00')
+ERROR 2025-12-21 14:29:32,709 basehttp 59352 36096 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:29:32,710 basehttp 59352 21752 code 400, message Bad request version ('§\x95\x11X')
+ERROR 2025-12-21 14:29:32,711 basehttp 59352 21752 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:29:32,712 basehttp 59352 58328 code 400, message Bad request version ("\x97Q\\~ù'd^[¥º&Q»Ì\x07DBj\x94<\x8eWKªÐRPó´É\x83ë\x8a")
+ERROR 2025-12-21 14:29:32,713 basehttp 59352 58328 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:29:32,714 basehttp 59352 58352 code 400, message Bad request syntax ('\x16\x03\x01\x06À\x01\x00\x06¼\x03\x03/\x17c_Ú\x86<$Î\x03¾¶\x0fü\x95å*{<')
+ERROR 2025-12-21 14:29:32,714 basehttp 59352 58352 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:29:46,496 autoreload 44688 49984 Watching for file changes with StatReloader
+INFO 2025-12-21 14:29:48,580 basehttp 44688 792 code 400, message Bad request version ('ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06s')
+ERROR 2025-12-21 14:29:48,581 basehttp 44688 792 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:29:48,583 basehttp 44688 8680 code 400, message Bad request version ('\x00\x02\x01\x00\x00\x17\x00\x00\x003\x04ï\x04íJJ\x00\x01\x00\x11ì\x04Àr+£\x9f±\x19\x11g')
+ERROR 2025-12-21 14:29:48,584 basehttp 44688 8680 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:30:32,998 autoreload 44688 49984 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:30:34,208 autoreload 55300 40148 Watching for file changes with StatReloader
+INFO 2025-12-21 14:31:16,347 autoreload 57052 57244 Watching for file changes with StatReloader
+INFO 2025-12-21 14:31:18,777 basehttp 57052 792 code 400, message Bad request version ('9¾ÚC.\x14ºN\x9c1T\x98KÔª\x10Èð3©\x93,\x81ócç\x8a\x1a\x12\x8c³\x82\x1a)Ç\x84a¿Ê\x14õèµÎQ\x1béÁÅ÷3\x90A\x13Í¹,\x90\x16d\x91¹\x86²ý\x9a\xad\x06Sk¤K\x14CÉGF±¶N')
+ERROR 2025-12-21 14:31:18,778 basehttp 57052 792 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:31:18,781 basehttp 57052 10500 code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06ZZ\x03\x04\x03\x03\x00-\x00\x02\x01\x01\x00')
+ERROR 2025-12-21 14:31:18,782 basehttp 57052 10500 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:31:47,743 basehttp 57052 52264 code 400, message Bad request version ('JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06S')
+ERROR 2025-12-21 14:31:47,743 basehttp 57052 52264 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:31:47,744 basehttp 57052 52572 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06à\x01\x00\x06Ü\x03\x03>>º+\x87á\x8b&³')
+ERROR 2025-12-21 14:31:47,745 basehttp 57052 52572 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:32:05,141 autoreload 57052 57244 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:32:06,360 autoreload 44304 59084 Watching for file changes with StatReloader
+INFO 2025-12-21 14:32:13,496 autoreload 53120 55376 Watching for file changes with StatReloader
+INFO 2025-12-21 14:32:16,254 basehttp 53120 48528 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06À\x01\x00\x06¼\x03\x03ÛøÈë)xÐÅ{`NÔÇ\x95\x83±åÉ%ßÍ§©\x94í¶J\x18ÆºL,')
+ERROR 2025-12-21 14:32:16,255 basehttp 53120 48528 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:32:16,258 basehttp 53120 35472 code 400, message Bad request version ('\x00ú\x00\x00\x01\x00\x01')
+ERROR 2025-12-21 14:32:16,259 basehttp 53120 35472 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:32:49,482 autoreload 53120 55376 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:32:52,776 autoreload 48476 33608 Watching for file changes with StatReloader
+INFO 2025-12-21 14:32:54,516 basehttp 48476 25152 code 400, message Bad request version ('O¾öaÊh')
+ERROR 2025-12-21 14:32:54,517 basehttp 48476 25152 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:32:54,520 basehttp 48476 50008 code 400, message Bad request version ('ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06sjj\x00\x00ÿ\x01\x00\x01\x00\x00')
+ERROR 2025-12-21 14:32:54,520 basehttp 48476 50008 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:34:53,518 autoreload 56024 58928 Watching for file changes with StatReloader
+INFO 2025-12-21 14:34:55,382 basehttp 56024 60252 code 400, message Bad request version ('\x80J\x89\x07ÌÐ¸^\x80X7õXp°7M0Ã¨¬\xad\x96¢Í1Ä')
+ERROR 2025-12-21 14:34:55,383 basehttp 56024 60252 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:34:55,385 basehttp 56024 41124 code 400, message Bad request version ('«À²ÂoÇüÄù¾)\x96\x01ÛùQ\x9ee\x16Ä\\¦\x87çRmãb2~Â\x16¸\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06')
+ERROR 2025-12-21 14:34:55,386 basehttp 56024 41124 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+WARNING 2025-12-21 14:36:05,538 basehttp 56024 47136 "GET / HTTP/1.1" 404 2331
+INFO 2025-12-21 14:36:18,785 autoreload 56024 58928 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:36:22,613 autoreload 52572 58824 Watching for file changes with StatReloader
+INFO 2025-12-21 14:36:24,816 basehttp 52572 59916 "GET / HTTP/1.1" 301 0
+INFO 2025-12-21 14:36:24,818 basehttp 52572 55772 code 400, message Bad request version ('\x02h2\x08http/1.1\x00')
+ERROR 2025-12-21 14:36:24,819 basehttp 52572 55772 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:24,821 basehttp 52572 56476 code 400, message Bad request version ('ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06s')
+ERROR 2025-12-21 14:36:24,822 basehttp 52572 56476 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:39,394 autoreload 52572 58824 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:36:40,549 autoreload 28308 53832 Watching for file changes with StatReloader
+INFO 2025-12-21 14:36:44,728 basehttp 28308 33736 code 400, message Bad request version ('\x1a\x1a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063ZZ\x00\x00\x00\x12\x00\x00\x00-\x00\x02\x01\x01\x00')
+ERROR 2025-12-21 14:36:44,729 basehttp 28308 33736 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:44,730 basehttp 28308 41024 code 400, message Bad request version ('\x8b7')
+ERROR 2025-12-21 14:36:44,731 basehttp 28308 41024 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:44,732 basehttp 28308 53764 code 400, message Bad request version ('\x00')
+ERROR 2025-12-21 14:36:44,732 basehttp 28308 53764 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:44,733 basehttp 28308 58972 code 400, message Bad request version ('Ý')
+ERROR 2025-12-21 14:36:44,734 basehttp 28308 58972 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:45,141 basehttp 28308 10944 code 400, message Bad request version ('\x02h2\x08http/1.1\x00+\x00\x07\x06\x8a\x8a\x03\x04\x03\x03\x00')
+ERROR 2025-12-21 14:36:45,141 basehttp 28308 10944 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:45,142 basehttp 28308 53224 code 400, message Bad request version ('ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06S')
+INFO 2025-12-21 14:36:45,143 basehttp 28308 33868 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03%YyH\xadÎ¼gÞ*Ï\x15\x12å')
+ERROR 2025-12-21 14:36:45,143 basehttp 28308 53224 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:36:45,143 basehttp 28308 33868 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:45,145 basehttp 28308 40864 code 400, message Bad request version ('\x00\x02\x01\x00\x00\x1b\x00\x03\x02\x00\x02\x00-\x00\x02\x01\x01\x00')
+ERROR 2025-12-21 14:36:45,146 basehttp 28308 40864 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:45,298 basehttp 28308 56968 code 400, message Bad request version ('¯\x19\x01\x02äib.½D\x83')
+ERROR 2025-12-21 14:36:45,298 basehttp 28308 56968 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:45,300 basehttp 28308 39836 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x06À\x01\x00\x06¼\x03\x03\x91`!eå\x9eQjI÷')
+INFO 2025-12-21 14:36:45,300 basehttp 28308 57324 code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00')
+ERROR 2025-12-21 14:36:45,300 basehttp 28308 39836 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:36:45,301 basehttp 28308 57324 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:36:45,302 basehttp 28308 58960 code 400, message Bad request version ('**\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Szz\x00\x00\x00\x17\x00\x00\x00')
+ERROR 2025-12-21 14:36:45,302 basehttp 28308 58960 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:24,968 autoreload 28308 53832 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:37:26,132 autoreload 59068 25672 Watching for file changes with StatReloader
+INFO 2025-12-21 14:37:36,437 basehttp 59068 8680 code 400, message Bad request version ('¶À,\x91\x134\x8b')
+ERROR 2025-12-21 14:37:36,438 basehttp 59068 8680 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:36,441 basehttp 59068 60076 code 400, message Bad request version ("ø\x82ÞÆ'\x00á\x8eMÃÅ\x88Äÿh\x99PW¶¡µkªí1\x19Â\x96ù4\x00")
+ERROR 2025-12-21 14:37:36,441 basehttp 59068 60076 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:41,698 autoreload 59068 25672 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:37:42,905 autoreload 24656 55376 Watching for file changes with StatReloader
+INFO 2025-12-21 14:37:48,203 autoreload 59924 60312 Watching for file changes with StatReloader
+INFO 2025-12-21 14:37:50,654 basehttp 59924 48376 code 400, message Bad request syntax ('\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03ì\x0f§\xad7(ñvü\x8fe\x02Î¥³')
+ERROR 2025-12-21 14:37:50,655 basehttp 59924 48376 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:50,656 basehttp 59924 38588 code 400, message Bad request version ('\x8bÝ8qHÏM\x7f[ü³|')
+ERROR 2025-12-21 14:37:50,656 basehttp 59924 38588 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:50,659 basehttp 59924 37780 code 400, message Bad HTTP/0.9 request type ('\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03A\x009e\x9a4º²\\z\x95\x89]Ç.¡ÐÕùUk\x93\x8b\x0f$4\x83:\x8aÀõ³')
+INFO 2025-12-21 14:37:50,660 basehttp 59924 47548 code 400, message Bad request version ('\x17ÈÁ:\x16\x8b§/\x16+\x8bØ')
+ERROR 2025-12-21 14:37:50,661 basehttp 59924 37780 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:37:50,661 basehttp 59924 47548 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,173 basehttp 59924 1576 code 400, message Bad request version ('³\x97æÆ\x00')
+ERROR 2025-12-21 14:37:51,173 basehttp 59924 1576 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,174 basehttp 59924 48676 code 400, message Bad request syntax ('\x16\x03\x01\x07\x00\x01\x00\x06ü\x03\x03\x07C¹1e')
+INFO 2025-12-21 14:37:51,175 basehttp 59924 60136 code 400, message Bad request version ('êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x93ªª\x00\x00\x00\x17\x00\x00\x00')
+ERROR 2025-12-21 14:37:51,175 basehttp 59924 48676 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:37:51,176 basehttp 59924 60136 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,177 basehttp 59924 45296 code 400, message Bad request version ('Ò\x98p`»I\x99ÈÃ\x7fd\x0eK¨:/ì££ö\x84$cK\x00"\x19\x19Ð¬é×\x956rL¦Fz\x7f?\x83¼\x0fv0±sAÏ«')
+ERROR 2025-12-21 14:37:51,177 basehttp 59924 45296 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,317 basehttp 59924 58828 code 400, message Bad request version ('\x1b\x98\x13ÝðF\x04\x05\x19\x00þ')
+ERROR 2025-12-21 14:37:51,318 basehttp 59924 58828 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,319 basehttp 59924 52984 code 400, message Bad request version ('0`YMw5iwHÜ÷³')
+INFO 2025-12-21 14:37:51,320 basehttp 59924 59444 code 400, message Bad request version ('\x00\x02\x01\x00\x00')
+ERROR 2025-12-21 14:37:51,320 basehttp 59924 52984 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:37:51,320 basehttp 59924 59444 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,322 basehttp 59924 47216 code 400, message Bad request version ('ÔÀ>¼\x14ÏÖIä\x00\x8c\x8c*Ó\x9f\x8f\x9cÝ§uÎËC¿\x8cF!¤¬dù')
+ERROR 2025-12-21 14:37:51,323 basehttp 59924 47216 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,444 basehttp 59924 41476 code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x17\x00\x00ÿ\x01\x00\x01\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x12\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00')
+INFO 2025-12-21 14:37:51,445 basehttp 59924 58576 code 400, message Bad request version ('£U\x91\x91õ£\x9a\x80¹è?:Îââ<6/y\x05×\x9b')
+ERROR 2025-12-21 14:37:51,445 basehttp 59924 41476 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:37:51,446 basehttp 59924 58576 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:37:51,447 basehttp 59924 54736 code 400, message Bad request version ('\x00\x02\x01\x00\x00\x12\x00\x00\x00')
+INFO 2025-12-21 14:37:51,448 basehttp 59924 57144 code 400, message Bad request version ('\x00\x02\x01\x00DÍ\x00\x05\x00\x03\x02h2\x003\x04ï\x04í')
+ERROR 2025-12-21 14:37:51,448 basehttp 59924 54736 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+ERROR 2025-12-21 14:37:51,448 basehttp 59924 57144 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:02,062 autoreload 28308 23884 Watching for file changes with StatReloader
+INFO 2025-12-21 14:38:03,675 basehttp 28308 59320 code 400, message Bad request version ('±¢&*Y')
+ERROR 2025-12-21 14:38:03,676 basehttp 28308 59320 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:03,679 basehttp 28308 57732 code 400, message Bad request version ('\x07w£')
+ERROR 2025-12-21 14:38:03,680 basehttp 28308 57732 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:25,147 autoreload 28308 23884 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:38:29,035 autoreload 13900 60232 Watching for file changes with StatReloader
+INFO 2025-12-21 14:38:31,961 basehttp 13900 49856 code 400, message Bad request version ('\x1a\x1a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06sªª\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00#\x00\x00\x00\x17\x00\x00\x00')
+ERROR 2025-12-21 14:38:31,962 basehttp 13900 49856 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:31,963 basehttp 13900 57952 code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x17\x00\x00\x00')
+ERROR 2025-12-21 14:38:31,964 basehttp 13900 57952 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:31,964 basehttp 13900 25152 code 400, message Bad request version ('\x02h2\x08http/1.1\x00\x05\x00\x05\x01\x00\x00\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00\x1b\x00\x03\x02\x00\x02\x00+\x00\x07\x06**\x03\x04\x03\x03\x00')
+ERROR 2025-12-21 14:38:31,965 basehttp 13900 25152 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:31,966 basehttp 13900 58580 code 400, message Bad request version (';æþ\x0fÌ`{ç6äÓË&x1\x92\x10ËQ\x84Ã\x86Sÿ$\x8dHï¾¢øÛìÞC]÷\x0eÍ«\x83\x17')
+ERROR 2025-12-21 14:38:31,966 basehttp 13900 58580 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:38,154 autoreload 58260 19860 Watching for file changes with StatReloader
+INFO 2025-12-21 14:38:39,899 basehttp 58260 57244 code 400, message Bad request version ('ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063')
+ERROR 2025-12-21 14:38:39,900 basehttp 58260 57244 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:38:39,902 basehttp 58260 51468 code 400, message Bad request version ('î§\x92æ\x96Î!ÊHkF\x8c\x0f')
+ERROR 2025-12-21 14:38:39,903 basehttp 58260 51468 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:39:30,047 autoreload 58260 19860 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:39:32,869 autoreload 2688 42116 Watching for file changes with StatReloader
+INFO 2025-12-21 14:39:37,981 basehttp 2688 57684 code 400, message Bad request version ('Ü\x16G±¶\x99')
+ERROR 2025-12-21 14:39:37,981 basehttp 2688 57684 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:39:37,983 basehttp 2688 57916 code 400, message Bad request version ('®Û.\x82mIð=î\x8c\x11\x15\x8b\x9b\x13¦¡\x83\x9e1eÐØÓ\x00')
+ERROR 2025-12-21 14:39:37,983 basehttp 2688 57916 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:39:41,819 basehttp 2688 51616 code 400, message Bad request version ('å-Ñ1&²y»²\x1bG\x84©Í\x97<\x9b?')
+ERROR 2025-12-21 14:39:41,819 basehttp 2688 51616 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+INFO 2025-12-21 14:39:41,821 basehttp 2688 44452 code 400, message Bad request version ('-\x1aØ\x01\x8a¼Y\x91"\x94\x0f°v:G\x02Aì·uÉu¤y_\x96\x86¶\x9c0\x84\x19#\x93ûª8û\x98\x80\x14ÖyôÆA5\x07$y¥O\x15Ü½\x9a\x96Ëóa\x95äpA\x9d¹@\x90·3\x14[1*×\x9dßB\x84¸«\x19\x94Ç7ÀWExk\x8cÝÈ\x05èãtÆ£³¤¤Z')
+ERROR 2025-12-21 14:39:41,821 basehttp 2688 44452 You're accessing the development server over HTTPS, but it only supports HTTP.
+
+WARNING 2025-12-21 14:39:50,363 basehttp 2688 57184 "GET / HTTP/1.1" 404 2331
+INFO 2025-12-21 14:40:55,885 autoreload 2688 42116 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:40:57,043 autoreload 44784 30832 Watching for file changes with StatReloader
+INFO 2025-12-21 14:41:08,324 autoreload 44784 30832 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:41:09,439 autoreload 11804 58568 Watching for file changes with StatReloader
+INFO 2025-12-21 14:41:22,125 autoreload 34684 59284 Watching for file changes with StatReloader
+WARNING 2025-12-21 14:41:29,259 basehttp 34684 56308 "GET / HTTP/1.1" 404 179
+ERROR 2025-12-21 14:42:45,612 basehttp 34684 56308 "GET /health/ HTTP/1.1" 500 145
+INFO 2025-12-21 14:43:59,943 autoreload 34684 59284 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:44:03,429 autoreload 56080 43408 Watching for file changes with StatReloader
+INFO 2025-12-21 14:44:05,595 basehttp 56080 43612 "GET / HTTP/1.1" 302 0
+WARNING 2025-12-21 14:44:05,604 basehttp 56080 43612 "GET /docs/ HTTP/1.1" 404 179
+INFO 2025-12-21 14:44:23,468 autoreload 56080 43408 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:44:24,636 autoreload 57772 47212 Watching for file changes with StatReloader
+INFO 2025-12-21 14:46:01,496 autoreload 57772 47212 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:46:02,905 autoreload 60380 59576 Watching for file changes with StatReloader
+INFO 2025-12-21 14:46:50,776 autoreload 58524 38992 Watching for file changes with StatReloader
+ERROR 2025-12-21 14:46:55,009 basehttp 58524 34980 "GET / HTTP/1.1" 500 145
+INFO 2025-12-21 14:47:36,537 autoreload 58524 38992 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:47:37,682 autoreload 57056 10768 Watching for file changes with StatReloader
+INFO 2025-12-21 14:47:58,639 autoreload 57056 10768 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:47:59,774 autoreload 60148 50120 Watching for file changes with StatReloader
+INFO 2025-12-21 14:49:26,906 autoreload 54620 50268 Watching for file changes with StatReloader
+ERROR 2025-12-21 14:49:31,574 basehttp 54620 51292 "GET / HTTP/1.1" 500 145
+INFO 2025-12-21 14:50:12,513 autoreload 54620 50268 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 14:50:13,647 autoreload 34556 58968 Watching for file changes with StatReloader
+INFO 2025-12-21 14:50:17,106 autoreload 47480 59964 Watching for file changes with StatReloader
+ERROR 2025-12-21 14:50:19,555 basehttp 47480 58480 "GET / HTTP/1.1" 500 145
+INFO 2025-12-21 14:52:40,637 autoreload 47480 59964 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:52:41,902 autoreload 58256 57948 Watching for file changes with StatReloader
+INFO 2025-12-21 14:52:48,181 autoreload 49856 36680 Watching for file changes with StatReloader
+INFO 2025-12-21 14:52:49,914 basehttp 49856 52328 "GET / HTTP/1.1" 200 2198
+WARNING 2025-12-21 14:52:49,935 basehttp 49856 52328 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:49,938 basehttp 49856 18188 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:49,940 basehttp 49856 58012 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:49,941 basehttp 49856 30916 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:49,943 basehttp 49856 55016 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:49,944 basehttp 49856 49616 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:49,946 basehttp 49856 52328 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:49,953 basehttp 49856 52328 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 404 179
+WARNING 2025-12-21 14:52:53,606 basehttp 49856 52328 "GET /apiLogin/?next=/ HTTP/1.1" 404 179
+INFO 2025-12-21 14:53:06,210 basehttp 49856 52328 "GET / HTTP/1.1" 200 2198
+WARNING 2025-12-21 14:53:06,230 basehttp 49856 52328 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:53:06,233 basehttp 49856 49616 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:53:06,233 basehttp 49856 55016 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+INFO 2025-12-21 14:53:06,252 basehttp 49856 49616 - Broken pipe from ('127.0.0.1', 56058)
+
+WARNING 2025-12-21 14:53:06,252 basehttp 49856 30916 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:53:06,253 basehttp 49856 58012 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:53:06,255 basehttp 49856 18188 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:53:06,255 basehttp 49856 52328 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+INFO 2025-12-21 14:54:45,198 autoreload 49856 36680 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:54:46,347 autoreload 49916 47560 Watching for file changes with StatReloader
+INFO 2025-12-21 14:54:52,231 autoreload 49916 47560 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:54:53,375 autoreload 42880 48628 Watching for file changes with StatReloader
+INFO 2025-12-21 14:54:57,879 autoreload 47784 46940 Watching for file changes with StatReloader
+INFO 2025-12-21 14:54:59,854 basehttp 47784 48380 "GET / HTTP/1.1" 200 2198
+WARNING 2025-12-21 14:54:59,874 basehttp 47784 44244 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:54:59,875 basehttp 47784 48380 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:54:59,877 basehttp 47784 52292 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:54:59,878 basehttp 47784 59144 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:54:59,879 basehttp 47784 56092 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:54:59,880 basehttp 47784 33212 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:54:59,881 basehttp 47784 44244 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+INFO 2025-12-21 14:55:10,392 basehttp 47784 44244 "GET / HTTP/1.1" 200 2198
+WARNING 2025-12-21 14:55:10,411 basehttp 47784 44244 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:10,412 basehttp 47784 33212 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:10,414 basehttp 47784 56092 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:10,415 basehttp 47784 59144 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:10,416 basehttp 47784 52292 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:10,417 basehttp 47784 48380 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:10,418 basehttp 47784 44244 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+INFO 2025-12-21 14:55:16,708 autoreload 47784 46940 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:55:17,824 autoreload 58484 3332 Watching for file changes with StatReloader
+INFO 2025-12-21 14:55:22,357 autoreload 58484 3332 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:55:25,630 autoreload 60036 51924 Watching for file changes with StatReloader
+ERROR 2025-12-21 14:55:27,305 basehttp 60036 49912 "GET / HTTP/1.1" 500 145
+INFO 2025-12-21 14:55:34,798 autoreload 60036 51924 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:55:35,986 autoreload 60200 57448 Watching for file changes with StatReloader
+INFO 2025-12-21 14:55:50,393 autoreload 60200 57448 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 14:55:54,402 autoreload 58504 53224 Watching for file changes with StatReloader
+INFO 2025-12-21 14:55:56,427 basehttp 58504 57544 "GET / HTTP/1.1" 200 2198
+WARNING 2025-12-21 14:55:56,445 basehttp 58504 49376 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:56,450 basehttp 58504 57544 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+INFO 2025-12-21 14:55:56,450 basehttp 58504 49376 - Broken pipe from ('127.0.0.1', 56207)
+
+WARNING 2025-12-21 14:55:56,451 basehttp 58504 55372 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+INFO 2025-12-21 14:55:56,451 basehttp 58504 57544 - Broken pipe from ('127.0.0.1', 56206)
+
+WARNING 2025-12-21 14:55:56,452 basehttp 58504 56412 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:56,454 basehttp 58504 51616 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:56,454 basehttp 58504 58776 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:56,455 basehttp 58504 42972 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 14:55:59,480 basehttp 58504 42972 "GET /apiLogin/?next=/ HTTP/1.1" 404 179
+INFO 2025-12-21 14:56:54,803 autoreload 58504 53224 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 14:56:55,966 autoreload 58576 38492 Watching for file changes with StatReloader
+INFO 2025-12-21 14:58:25,541 autoreload 58352 50524 Watching for file changes with StatReloader
+INFO 2025-12-21 15:00:55,817 autoreload 51412 53632 Watching for file changes with StatReloader
+INFO 2025-12-21 15:00:57,876 basehttp 51412 45240 "GET / HTTP/1.1" 200 2198
+WARNING 2025-12-21 15:00:57,894 basehttp 51412 45240 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:00:57,896 basehttp 51412 60156 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+INFO 2025-12-21 15:00:57,898 basehttp 51412 45240 - Broken pipe from ('127.0.0.1', 56430)
+
+WARNING 2025-12-21 15:00:57,899 basehttp 51412 50556 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:00:57,900 basehttp 51412 59088 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:00:57,902 basehttp 51412 26616 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:00:57,903 basehttp 51412 51924 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:00:57,904 basehttp 51412 57148 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:00:59,711 basehttp 51412 57148 "GET /apiLogin/?next=/ HTTP/1.1" 404 179
+INFO 2025-12-21 15:02:27,226 autoreload 51412 53632 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 15:02:28,354 autoreload 57056 33392 Watching for file changes with StatReloader
+INFO 2025-12-21 15:02:33,612 autoreload 44700 8344 Watching for file changes with StatReloader
+INFO 2025-12-21 15:02:44,947 basehttp 44700 38992 "GET / HTTP/1.1" 200 2198
+WARNING 2025-12-21 15:02:44,965 basehttp 44700 38992 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:44,967 basehttp 44700 45080 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:44,969 basehttp 44700 53008 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:44,970 basehttp 44700 52784 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:44,971 basehttp 44700 58580 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:44,972 basehttp 44700 43168 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:44,974 basehttp 44700 38992 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:46,403 basehttp 44700 38992 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:46,404 basehttp 44700 43168 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:46,408 basehttp 44700 43168 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:48,759 basehttp 44700 43168 "GET /apiLogin/?next=/ HTTP/1.1" 404 179
+WARNING 2025-12-21 15:02:48,786 basehttp 44700 43168 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:03:27,043 basehttp 44700 43168 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:03:27,055 basehttp 44700 43168 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+INFO 2025-12-21 15:05:50,760 autoreload 44700 8344 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 15:05:51,890 autoreload 56828 2688 Watching for file changes with StatReloader
+INFO 2025-12-21 15:05:57,777 autoreload 56828 2688 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 15:05:58,954 autoreload 32960 59576 Watching for file changes with StatReloader
+INFO 2025-12-21 15:06:06,972 autoreload 32960 59576 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 15:06:08,187 autoreload 53768 38376 Watching for file changes with StatReloader
+INFO 2025-12-21 15:06:31,241 autoreload 17616 59948 Watching for file changes with StatReloader
+INFO 2025-12-21 15:07:13,217 autoreload 35976 51948 Watching for file changes with StatReloader
+INFO 2025-12-21 15:07:14,861 basehttp 35976 41076 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:07:14,880 basehttp 35976 41076 "GET /docs/ HTTP/1.1" 200 2203
+WARNING 2025-12-21 15:07:14,901 basehttp 35976 41076 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:07:14,907 basehttp 35976 59208 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:07:14,907 basehttp 35976 51664 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:07:14,908 basehttp 35976 58972 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:07:14,910 basehttp 35976 49732 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:07:14,911 basehttp 35976 52296 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:07:14,912 basehttp 35976 41076 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:07:16,622 basehttp 35976 41076 "GET /docs/apiLogin/?next=/docs/ HTTP/1.1" 404 179
+INFO 2025-12-21 15:07:46,984 autoreload 35976 51948 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 15:07:48,118 autoreload 55884 40032 Watching for file changes with StatReloader
+INFO 2025-12-21 15:08:02,570 autoreload 55884 40032 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 15:08:03,721 autoreload 59140 25232 Watching for file changes with StatReloader
+INFO 2025-12-21 15:08:39,405 autoreload 59140 25232 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:08:40,611 autoreload 35084 49984 Watching for file changes with StatReloader
+INFO 2025-12-21 15:08:44,515 autoreload 57172 41516 Watching for file changes with StatReloader
+INFO 2025-12-21 15:08:46,017 basehttp 57172 48940 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:08:46,036 basehttp 57172 48940 "GET /docs/ HTTP/1.1" 200 2210
+WARNING 2025-12-21 15:08:46,055 basehttp 57172 45240 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:08:46,057 basehttp 57172 48940 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:08:46,060 basehttp 57172 58732 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:08:46,062 basehttp 57172 35740 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:08:46,062 basehttp 57172 43252 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:08:46,065 basehttp 57172 38376 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:08:46,066 basehttp 57172 45240 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+INFO 2025-12-21 15:09:40,114 autoreload 45820 35636 Watching for file changes with StatReloader
+INFO 2025-12-21 15:09:42,311 basehttp 45820 50120 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:09:42,329 basehttp 45820 50120 "GET /docs/ HTTP/1.1" 200 2210
+WARNING 2025-12-21 15:09:42,350 basehttp 45820 50120 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:09:42,354 basehttp 45820 56080 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:09:42,357 basehttp 45820 47540 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:09:42,358 basehttp 45820 57804 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:09:42,360 basehttp 45820 54244 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:09:42,361 basehttp 45820 56776 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:09:42,362 basehttp 45820 50120 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:09:43,668 basehttp 45820 50120 "GET /accounts/login/?next=/docs/ HTTP/1.1" 404 179
+INFO 2025-12-21 15:09:58,931 autoreload 45820 35636 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 15:10:00,124 autoreload 59788 2688 Watching for file changes with StatReloader
+INFO 2025-12-21 15:10:03,961 autoreload 55276 37472 Watching for file changes with StatReloader
+INFO 2025-12-21 15:10:05,631 basehttp 55276 60368 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:10:05,650 basehttp 55276 60368 "GET /docs/ HTTP/1.1" 200 2210
+WARNING 2025-12-21 15:10:05,673 basehttp 55276 60368 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:05,676 basehttp 55276 51140 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:05,679 basehttp 55276 35692 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:05,681 basehttp 55276 42644 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:05,682 basehttp 55276 29652 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:05,683 basehttp 55276 52572 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:05,684 basehttp 55276 60368 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:08,314 basehttp 55276 60368 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:08,315 basehttp 55276 52572 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:08,324 basehttp 55276 52572 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:09,822 basehttp 55276 52572 "GET /accounts/login/?next=/docs/ HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:09,848 basehttp 55276 52572 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:48,915 basehttp 55276 52572 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:48,923 basehttp 55276 52572 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:49,999 basehttp 55276 52572 "GET /accounts/login/?next=/docs/ HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:50,024 basehttp 55276 52572 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:50,878 basehttp 55276 52572 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:10:50,898 basehttp 55276 52572 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+INFO 2025-12-21 15:11:10,733 autoreload 55276 37472 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:11:11,913 autoreload 60092 43856 Watching for file changes with StatReloader
+INFO 2025-12-21 15:11:42,381 autoreload 60092 43856 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:11:45,536 autoreload 57684 52420 Watching for file changes with StatReloader
+INFO 2025-12-21 15:11:47,960 basehttp 57684 37368 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:11:47,975 basehttp 57684 37368 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:11:47,994 basehttp 57684 56644 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:47,996 basehttp 57684 37368 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:47,997 basehttp 57684 49712 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+INFO 2025-12-21 15:11:48,000 basehttp 57684 37368 - Broken pipe from ('127.0.0.1', 57087)
+
+WARNING 2025-12-21 15:11:48,001 basehttp 57684 40456 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:48,001 basehttp 57684 12168 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:48,002 basehttp 57684 49692 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:48,003 basehttp 57684 56644 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:56,892 basehttp 57684 56644 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:56,893 basehttp 57684 49692 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:56,903 basehttp 57684 49692 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+INFO 2025-12-21 15:11:59,185 basehttp 57684 49692 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:11:59,213 basehttp 57684 49692 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:59,213 basehttp 57684 56644 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:59,215 basehttp 57684 12168 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:59,218 basehttp 57684 40456 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:59,219 basehttp 57684 49712 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:59,220 basehttp 57684 58112 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:59,221 basehttp 57684 49692 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:11:59,222 basehttp 57684 56644 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+INFO 2025-12-21 15:12:17,085 autoreload 59448 59840 Watching for file changes with StatReloader
+INFO 2025-12-21 15:12:22,560 basehttp 59448 51424 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:12:22,577 basehttp 59448 51424 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:12:22,593 basehttp 59448 51424 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:22,596 basehttp 59448 44844 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:22,598 basehttp 59448 57712 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:22,599 basehttp 59448 29816 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:22,600 basehttp 59448 38232 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:22,601 basehttp 59448 20016 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:22,602 basehttp 59448 51424 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:24,480 basehttp 59448 51424 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:24,481 basehttp 59448 20016 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:24,490 basehttp 59448 20016 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+INFO 2025-12-21 15:12:25,954 basehttp 59448 20016 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:12:25,970 basehttp 59448 20016 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:25,980 basehttp 59448 51424 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:25,981 basehttp 59448 38232 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:25,983 basehttp 59448 29816 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:25,984 basehttp 59448 20016 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:25,985 basehttp 59448 57712 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:25,986 basehttp 59448 44844 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:25,987 basehttp 59448 51424 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+INFO 2025-12-21 15:12:57,901 basehttp 59448 51424 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:12:57,935 basehttp 59448 44844 "GET /static/drf-yasg/style.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:57,936 basehttp 59448 51424 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:57,941 basehttp 59448 57712 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:57,943 basehttp 59448 20016 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:57,945 basehttp 59448 29816 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:57,946 basehttp 59448 38232 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:57,947 basehttp 59448 44844 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 404 179
+WARNING 2025-12-21 15:12:57,948 basehttp 59448 51424 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 404 179
+INFO 2025-12-21 15:13:52,656 autoreload 59448 59840 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:13:56,028 autoreload 39556 59144 Watching for file changes with StatReloader
+INFO 2025-12-21 15:13:57,941 basehttp 39556 49616 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:13:57,959 basehttp 39556 49616 "GET /docs/ HTTP/1.1" 200 1583
+INFO 2025-12-21 15:13:59,252 basehttp 39556 56308 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 200 2093
+INFO 2025-12-21 15:13:59,262 basehttp 39556 60044 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 200 145206
+INFO 2025-12-21 15:13:59,272 basehttp 39556 56308 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 200 14966
+INFO 2025-12-21 15:13:59,277 basehttp 39556 49616 "GET /static/drf-yasg/style.css HTTP/1.1" 200 1047
+INFO 2025-12-21 15:13:59,281 basehttp 39556 55412 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 200 322863
+INFO 2025-12-21 15:13:59,296 basehttp 39556 53760 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 200 56904
+INFO 2025-12-21 15:13:59,310 basehttp 39556 57616 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 200 1046584
+WARNING 2025-12-21 15:14:02,395 basehttp 39556 57616 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:14:02,459 basehttp 39556 49616 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css.map HTTP/1.1" 200 251096
+INFO 2025-12-21 15:14:02,481 basehttp 39556 55412 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js.map HTTP/1.1" 200 517830
+INFO 2025-12-21 15:14:02,488 basehttp 39556 53760 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js.map HTTP/1.1" 200 1540070
+INFO 2025-12-21 15:14:05,018 basehttp 39556 53760 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:14:05,047 basehttp 39556 53760 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:14:33,428 autoreload 39556 59144 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:14:36,605 autoreload 55372 10768 Watching for file changes with StatReloader
+INFO 2025-12-21 15:14:41,846 basehttp 55372 53100 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:14:41,861 basehttp 55372 53100 "GET /docs/ HTTP/1.1" 200 1583
+INFO 2025-12-21 15:14:43,039 basehttp 55372 59964 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 200 2093
+INFO 2025-12-21 15:14:43,040 basehttp 55372 53100 "GET /static/drf-yasg/style.css HTTP/1.1" 200 1047
+INFO 2025-12-21 15:14:43,044 basehttp 55372 59964 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 200 14966
+INFO 2025-12-21 15:14:43,044 basehttp 55372 50756 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 200 56904
+INFO 2025-12-21 15:14:43,045 basehttp 55372 37368 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 200 145206
+INFO 2025-12-21 15:14:43,048 basehttp 55372 21112 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 200 322863
+INFO 2025-12-21 15:14:43,052 basehttp 55372 51876 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 200 1046584
+WARNING 2025-12-21 15:14:44,643 basehttp 55372 51876 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:14:44,792 basehttp 55372 37368 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css.map HTTP/1.1" 200 251096
+INFO 2025-12-21 15:14:44,793 basehttp 55372 21112 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js.map HTTP/1.1" 200 517830
+INFO 2025-12-21 15:14:44,800 basehttp 55372 51876 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js.map HTTP/1.1" 200 1540070
+INFO 2025-12-21 15:14:47,289 basehttp 55372 51876 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:14:47,319 basehttp 55372 51876 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:14:59,926 basehttp 55372 51876 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:14:59,967 basehttp 55372 51876 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:16:47,841 autoreload 55372 10768 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:16:49,111 autoreload 60116 58600 Watching for file changes with StatReloader
+INFO 2025-12-21 15:16:59,157 autoreload 12168 59524 Watching for file changes with StatReloader
+INFO 2025-12-21 15:17:00,905 basehttp 12168 57308 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:17:00,922 basehttp 12168 57308 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:17:03,470 basehttp 12168 57308 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:17:16,260 basehttp 12168 57308 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:17:16,306 basehttp 12168 57308 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:18:56,068 autoreload 12168 59524 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:18:57,331 autoreload 34396 55660 Watching for file changes with StatReloader
+INFO 2025-12-21 15:18:58,727 autoreload 34396 55660 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:18:59,948 autoreload 8344 60076 Watching for file changes with StatReloader
+INFO 2025-12-21 15:20:01,561 autoreload 57144 53116 Watching for file changes with StatReloader
+INFO 2025-12-21 15:21:10,559 autoreload 43228 59948 Watching for file changes with StatReloader
+INFO 2025-12-21 15:21:12,228 basehttp 43228 55472 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:21:12,242 basehttp 43228 55472 "GET /docs/ HTTP/1.1" 200 1583
+WARNING 2025-12-21 15:21:14,718 basehttp 43228 55472 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2359
+INFO 2025-12-21 15:21:19,750 autoreload 43228 59948 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 15:21:20,846 autoreload 51904 49764 Watching for file changes with StatReloader
+INFO 2025-12-21 15:21:35,294 autoreload 55020 35692 Watching for file changes with StatReloader
+INFO 2025-12-21 15:21:37,314 basehttp 55020 35472 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:21:37,328 basehttp 55020 35472 "GET /docs/ HTTP/1.1" 200 1583
+INFO 2025-12-21 15:22:19,674 autoreload 55020 35692 E:\PunchMosBoard\Lib\site-packages\django\conf\global_settings.py changed, reloading.
+INFO 2025-12-21 15:23:59,833 autoreload 59840 56116 Watching for file changes with StatReloader
+INFO 2025-12-21 15:26:00,549 autoreload 59840 56116 E:\PunchMosBoard\Lib\site-packages\django\apps\__init__.py changed, reloading.
+INFO 2025-12-21 15:26:31,845 autoreload 3628 24572 Watching for file changes with StatReloader
+INFO 2025-12-21 15:26:34,574 basehttp 3628 59252 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:26:34,597 basehttp 3628 59252 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:26:35,370 basehttp 3628 52404 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 200 15480
+INFO 2025-12-21 15:26:35,415 basehttp 3628 59252 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 200 1046583
+INFO 2025-12-21 15:26:35,778 basehttp 3628 59252 "GET /docs/?format=openapi HTTP/1.1" 200 2609
+ERROR 2025-12-21 15:27:06,547 basehttp 3628 59252 "GET /api/viewrouter/system/info/ HTTP/1.1" 500 27272
+INFO 2025-12-21 15:28:06,339 autoreload 3628 24572 E:\PunchMosBoard\Lib\site-packages\rest_framework\settings.py changed, reloading.
+INFO 2025-12-21 15:28:09,985 autoreload 25012 41772 Watching for file changes with StatReloader
+INFO 2025-12-21 15:28:14,975 basehttp 25012 45004 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:28:14,990 basehttp 25012 45004 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:28:15,004 basehttp 25012 45004 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:28:15,004 basehttp 25012 50808 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:28:15,103 basehttp 25012 50808 "GET /docs/?format=openapi HTTP/1.1" 200 2609
+WARNING 2025-12-21 15:28:21,584 basehttp 25012 50808 "GET /api/viewrouter/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 15:29:08,219 basehttp 25012 50808 "GET /api/viewrouter/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 15:29:09,408 basehttp 25012 50808 "GET /api/viewrouter/system/info/ HTTP/1.1" 403 49
+INFO 2025-12-21 15:30:01,870 autoreload 25012 41772 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 15:30:03,002 autoreload 56644 42960 Watching for file changes with StatReloader
+INFO 2025-12-21 15:30:09,227 autoreload 13568 20116 Watching for file changes with StatReloader
+INFO 2025-12-21 15:30:20,530 basehttp 13568 52688 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:30:20,547 basehttp 13568 52688 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:30:20,561 basehttp 13568 52688 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:30:20,561 basehttp 13568 56624 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:30:20,612 basehttp 13568 56624 "GET /docs/?format=openapi HTTP/1.1" 200 2609
+INFO 2025-12-21 15:30:26,868 basehttp 13568 56624 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:30:27,962 basehttp 13568 60192 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 200 2093
+INFO 2025-12-21 15:30:27,963 basehttp 13568 56624 "GET /static/drf-yasg/style.css HTTP/1.1" 200 1047
+INFO 2025-12-21 15:30:27,964 basehttp 13568 48528 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 200 56904
+INFO 2025-12-21 15:30:27,967 basehttp 13568 60192 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 200 15480
+INFO 2025-12-21 15:30:27,970 basehttp 13568 52688 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 200 145206
+INFO 2025-12-21 15:30:27,971 basehttp 13568 49916 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 200 322863
+INFO 2025-12-21 15:30:27,977 basehttp 13568 53088 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 200 1046583
+INFO 2025-12-21 15:30:28,027 basehttp 13568 53088 "GET /docs/?format=openapi HTTP/1.1" 200 2609
+INFO 2025-12-21 15:30:28,028 basehttp 13568 49916 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 200 628
+INFO 2025-12-21 15:31:31,356 autoreload 13568 20116 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 15:31:32,557 autoreload 26736 48696 Watching for file changes with StatReloader
+INFO 2025-12-21 15:31:44,282 autoreload 50288 35692 Watching for file changes with StatReloader
+INFO 2025-12-21 15:32:24,769 autoreload 51308 55564 Watching for file changes with StatReloader
+INFO 2025-12-21 15:34:18,380 autoreload 8680 55632 Watching for file changes with StatReloader
+INFO 2025-12-21 15:34:20,264 basehttp 8680 28980 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:34:20,280 basehttp 8680 28980 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:34:20,298 basehttp 8680 4112 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:34:20,298 basehttp 8680 47540 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:34:20,299 basehttp 8680 19392 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:34:20,299 basehttp 8680 28980 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:34:20,299 basehttp 8680 53968 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:34:20,300 basehttp 8680 52448 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:34:20,302 basehttp 8680 4112 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:34:20,435 basehttp 8680 4112 "GET /docs/?format=openapi HTTP/1.1" 200 2609
+INFO 2025-12-21 15:34:31,273 basehttp 8680 4112 "GET /api/viewrouter/ HTTP/1.1" 200 185
+INFO 2025-12-21 15:35:40,312 autoreload 8680 55632 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 15:35:44,126 autoreload 52436 60044 Watching for file changes with StatReloader
+INFO 2025-12-21 15:35:46,650 basehttp 52436 40080 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:35:46,676 basehttp 52436 40080 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:35:46,695 basehttp 52436 40080 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:35:46,695 basehttp 52436 59884 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:35:46,695 basehttp 52436 57972 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:35:46,695 basehttp 52436 56100 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:35:46,695 basehttp 52436 59344 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:35:46,697 basehttp 52436 55404 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:35:46,700 basehttp 52436 40080 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:35:46,757 basehttp 52436 40080 "GET /docs/?format=openapi HTTP/1.1" 200 2609
+INFO 2025-12-21 15:36:09,432 autoreload 52436 60044 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 15:36:10,620 autoreload 58332 60048 Watching for file changes with StatReloader
+INFO 2025-12-21 15:36:19,749 autoreload 58332 60048 E:\PunchMosBoard\config\urls.py changed, reloading.
+INFO 2025-12-21 15:36:20,909 autoreload 25152 57716 Watching for file changes with StatReloader
+INFO 2025-12-21 15:36:29,353 autoreload 39376 35472 Watching for file changes with StatReloader
+INFO 2025-12-21 15:36:31,400 basehttp 39376 21736 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:36:31,421 basehttp 39376 21736 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:36:31,490 basehttp 39376 21736 "GET /docs/?format=openapi HTTP/1.1" 200 2459
+INFO 2025-12-21 15:46:03,465 autoreload 39376 35472 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 15:46:04,592 autoreload 54496 58992 Watching for file changes with StatReloader
+INFO 2025-12-21 15:46:31,825 autoreload 54496 58992 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 15:46:32,956 autoreload 56312 56104 Watching for file changes with StatReloader
+INFO 2025-12-21 15:48:09,512 autoreload 56312 56104 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 15:48:10,746 autoreload 50580 55916 Watching for file changes with StatReloader
+INFO 2025-12-21 15:48:17,570 autoreload 52436 58900 Watching for file changes with StatReloader
+INFO 2025-12-21 15:48:19,962 basehttp 52436 38916 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 15:48:20,001 basehttp 52436 38916 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:48:20,022 basehttp 52436 55256 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:48:20,022 basehttp 52436 38916 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:48:20,022 basehttp 52436 31512 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:48:20,023 basehttp 52436 58908 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:48:20,023 basehttp 52436 57324 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:48:20,023 basehttp 52436 59228 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:48:20,027 basehttp 52436 38916 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:48:20,079 basehttp 52436 38916 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+WARNING 2025-12-21 15:48:29,167 basehttp 52436 38916 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 43
+WARNING 2025-12-21 15:49:12,706 basehttp 52436 38916 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 28
+WARNING 2025-12-21 15:50:42,216 basehttp 52436 47332 "GET /apis/readyMoldview/getlist/ HTTP/1.1" 404 2285
+INFO 2025-12-21 15:52:03,651 autoreload 52436 58900 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 15:52:04,843 autoreload 60296 46528 Watching for file changes with StatReloader
+WARNING 2025-12-21 15:52:51,292 basehttp 60296 59936 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 26
+WARNING 2025-12-21 15:54:45,047 basehttp 60296 59936 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 26
+WARNING 2025-12-21 15:55:17,135 basehttp 60296 59936 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 26
+WARNING 2025-12-21 15:55:48,533 basehttp 60296 59936 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 26
+INFO 2025-12-21 15:55:58,654 basehttp 60296 59936 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 27
+INFO 2025-12-21 15:56:32,592 autoreload 60296 46528 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 15:56:33,778 autoreload 53952 11116 Watching for file changes with StatReloader
+INFO 2025-12-21 15:56:37,715 autoreload 24572 55404 Watching for file changes with StatReloader
+INFO 2025-12-21 15:56:39,960 basehttp 24572 15968 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 15:56:39,980 basehttp 24572 15968 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:56:39,983 basehttp 24572 38376 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 15:56:39,985 basehttp 24572 56312 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:56:39,988 basehttp 24572 15968 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:56:39,988 basehttp 24572 47112 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:56:39,989 basehttp 24572 45652 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:56:39,990 basehttp 24572 42660 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 15:56:40,103 basehttp 24572 42660 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+INFO 2025-12-21 15:56:40,104 basehttp 24572 45652 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 304 0
+WARNING 2025-12-21 15:56:46,640 basehttp 24572 45652 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 43
+INFO 2025-12-21 15:57:02,637 basehttp 24572 45652 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+INFO 2025-12-21 15:57:27,218 basehttp 24572 45652 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+INFO 2025-12-21 15:57:28,050 basehttp 24572 45652 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+WARNING 2025-12-21 15:57:38,078 basehttp 24572 45652 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 28
+INFO 2025-12-21 16:02:14,608 autoreload 24572 55404 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:02:15,755 autoreload 59284 59652 Watching for file changes with StatReloader
+INFO 2025-12-21 16:03:02,279 autoreload 59284 59652 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:03:03,553 autoreload 38440 42644 Watching for file changes with StatReloader
+INFO 2025-12-21 16:03:11,586 autoreload 38440 42644 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:03:12,833 autoreload 56104 49640 Watching for file changes with StatReloader
+INFO 2025-12-21 16:03:16,611 autoreload 56104 49640 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:03:17,777 autoreload 44244 36840 Watching for file changes with StatReloader
+INFO 2025-12-21 16:03:22,593 autoreload 44244 36840 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:03:23,744 autoreload 43440 59724 Watching for file changes with StatReloader
+INFO 2025-12-21 16:03:27,513 autoreload 43440 59724 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:03:28,651 autoreload 31332 56968 Watching for file changes with StatReloader
+INFO 2025-12-21 16:03:32,419 autoreload 31332 56968 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:03:33,582 autoreload 1576 60328 Watching for file changes with StatReloader
+INFO 2025-12-21 16:03:38,423 autoreload 1576 60328 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:03:39,546 autoreload 47112 57460 Watching for file changes with StatReloader
+WARNING 2025-12-21 16:03:46,533 basehttp 47112 32316 "GET /health/ HTTP/1.1" 404 2225
+WARNING 2025-12-21 16:03:46,578 basehttp 47112 32316 "GET /favicon.ico HTTP/1.1" 404 2237
+INFO 2025-12-21 16:03:57,391 basehttp 47112 32316 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 16:03:57,409 basehttp 47112 32316 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 16:03:57,428 basehttp 47112 32316 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:03:57,428 basehttp 47112 54964 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:03:57,428 basehttp 47112 54164 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:03:57,430 basehttp 47112 41076 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:03:57,430 basehttp 47112 7076 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:03:57,430 basehttp 47112 8680 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:03:57,433 basehttp 47112 54964 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:03:57,533 basehttp 47112 54964 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+INFO 2025-12-21 16:04:07,978 basehttp 47112 54964 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+INFO 2025-12-21 16:05:11,276 autoreload 47112 57460 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:05:12,491 autoreload 38332 49856 Watching for file changes with StatReloader
+INFO 2025-12-21 16:05:16,299 autoreload 38332 49856 E:\PunchMosBoard\config\settings.py changed, reloading.
+INFO 2025-12-21 16:05:17,465 autoreload 48528 49996 Watching for file changes with StatReloader
+INFO 2025-12-21 16:05:19,404 basehttp 48528 51448 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 16:05:19,421 basehttp 48528 51448 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 16:05:19,476 basehttp 48528 51448 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+INFO 2025-12-21 16:05:33,581 basehttp 48528 51448 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+INFO 2025-12-21 16:12:31,468 autoreload 48528 49996 E:\PunchMosBoard\api\callProcedure.py changed, reloading.
+INFO 2025-12-21 16:12:32,687 autoreload 48664 33032 Watching for file changes with StatReloader
+INFO 2025-12-21 16:12:45,058 autoreload 48664 33032 E:\PunchMosBoard\api\callProcedure.py changed, reloading.
+INFO 2025-12-21 16:12:46,213 autoreload 55404 10656 Watching for file changes with StatReloader
+INFO 2025-12-21 16:13:11,405 autoreload 55404 10656 E:\PunchMosBoard\api\callProcedure.py changed, reloading.
+INFO 2025-12-21 16:13:12,566 autoreload 59396 56432 Watching for file changes with StatReloader
+INFO 2025-12-21 16:13:41,942 autoreload 59396 56432 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 16:13:43,144 autoreload 43356 52292 Watching for file changes with StatReloader
+INFO 2025-12-21 16:13:53,379 autoreload 43356 52292 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 16:13:54,564 autoreload 43440 55072 Watching for file changes with StatReloader
+INFO 2025-12-21 16:14:20,060 autoreload 49156 45672 Watching for file changes with StatReloader
+INFO 2025-12-21 16:14:22,597 basehttp 49156 53476 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 16:14:22,615 basehttp 49156 53476 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 16:14:22,634 basehttp 49156 54420 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:14:22,634 basehttp 49156 52264 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:14:22,635 basehttp 49156 56100 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:14:22,635 basehttp 49156 53476 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:14:22,635 basehttp 49156 55480 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:14:22,635 basehttp 49156 57924 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:14:22,639 basehttp 49156 54420 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:14:22,681 basehttp 49156 54420 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+INFO 2025-12-21 16:14:41,382 basehttp 49156 54420 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 24
+INFO 2025-12-21 16:14:52,934 autoreload 49156 45672 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 16:14:56,397 autoreload 40456 25012 Watching for file changes with StatReloader
+INFO 2025-12-21 16:14:59,178 basehttp 40456 43112 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 16:14:59,219 basehttp 40456 43112 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+INFO 2025-12-21 16:14:59,223 basehttp 40456 37604 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 304 0
+INFO 2025-12-21 16:15:15,154 basehttp 40456 37604 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+WARNING 2025-12-21 16:25:23,092 basehttp 40456 55256 "GET /api/database/test/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:25:44,033 basehttp 40456 55256 "GET /api/database/test/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:26:34,834 basehttp 40456 55256 "GET /api/database/punchmos/ HTTP/1.1" 403 49
+INFO 2025-12-21 16:26:41,139 basehttp 40456 55256 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 16:26:41,163 basehttp 40456 55256 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:41,163 basehttp 40456 58524 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:41,165 basehttp 40456 58372 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:41,168 basehttp 40456 56952 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:41,169 basehttp 40456 59552 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:41,170 basehttp 40456 34240 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:41,170 basehttp 40456 55256 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:41,282 basehttp 40456 55256 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+INFO 2025-12-21 16:26:41,283 basehttp 40456 34240 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 304 0
+INFO 2025-12-21 16:26:49,637 basehttp 40456 34240 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+WARNING 2025-12-21 16:27:03,199 basehttp 40456 34240 "GET /api/database/punchmos/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:27:06,953 basehttp 40456 34240 "GET /api/database/test/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:27:31,974 basehttp 40456 34240 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:33:06,875 basehttp 40456 35976 "GET /api/database/test/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:35:05,341 basehttp 40456 35976 "GET /api/database/test/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:35:41,141 basehttp 40456 35976 "GET /api/system/info/ HTTP/1.1" 403 49
+INFO 2025-12-21 16:35:54,461 basehttp 40456 35976 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+WARNING 2025-12-21 16:35:58,632 basehttp 40456 35976 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:37:48,397 basehttp 40456 35976 "GET /api/system/info/ HTTP/1.1" 403 49
+INFO 2025-12-21 16:38:13,540 autoreload 40456 25012 E:\PunchMosBoard\api\permissions.py changed, reloading.
+INFO 2025-12-21 16:38:14,774 autoreload 50300 55124 Watching for file changes with StatReloader
+INFO 2025-12-21 16:38:19,441 autoreload 54508 28980 Watching for file changes with StatReloader
+WARNING 2025-12-21 16:38:26,158 basehttp 54508 58776 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:38:46,488 basehttp 54508 58776 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:39:19,088 basehttp 54508 58776 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:40:05,409 basehttp 54508 58776 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 403 26
+WARNING 2025-12-21 16:48:03,874 basehttp 54508 57324 "GET /api/system/info/ HTTP/1.1" 403 49
+INFO 2025-12-21 16:48:33,286 autoreload 56716 56076 Watching for file changes with StatReloader
+WARNING 2025-12-21 16:50:04,124 basehttp 56716 59504 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:50:36,935 basehttp 56716 59504 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:50:58,391 basehttp 56716 59504 "GET /api/system/info/ HTTP/1.1" 403 5114
+INFO 2025-12-21 16:50:59,567 basehttp 56716 58148 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3385
+INFO 2025-12-21 16:50:59,604 basehttp 56716 58848 "GET /static/rest_framework/js/jquery-3.5.1.min.js HTTP/1.1" 200 89476
+INFO 2025-12-21 16:50:59,607 basehttp 56716 57072 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3597
+INFO 2025-12-21 16:50:59,610 basehttp 56716 58148 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1719
+INFO 2025-12-21 16:50:59,615 basehttp 56716 58848 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2025-12-21 16:50:59,624 basehttp 56716 58012 "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2025-12-21 16:50:59,625 basehttp 56716 49996 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2025-12-21 16:50:59,630 basehttp 56716 57072 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2025-12-21 16:50:59,633 basehttp 56716 58148 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2025-12-21 16:50:59,647 basehttp 56716 59504 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2025-12-21 16:50:59,690 basehttp 56716 59504 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2025-12-21 16:51:32,411 basehttp 56716 59504 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+WARNING 2025-12-21 16:58:05,795 basehttp 56716 60080 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:58:06,655 basehttp 56716 60080 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:58:14,232 basehttp 56716 60080 "GET /api/system/info/ HTTP/1.1" 403 49
+WARNING 2025-12-21 16:58:23,471 basehttp 56716 60080 "GET /api/system/info/ HTTP/1.1" 403 49
+INFO 2025-12-21 16:59:10,412 autoreload 56716 56076 E:\PunchMosBoard\api\permissions.py changed, reloading.
+INFO 2025-12-21 16:59:11,690 autoreload 51896 35904 Watching for file changes with StatReloader
+INFO 2025-12-21 16:59:43,159 autoreload 51896 35904 E:\PunchMosBoard\api\views.py changed, reloading.
+INFO 2025-12-21 16:59:46,816 autoreload 55196 50628 Watching for file changes with StatReloader
+INFO 2025-12-21 16:59:51,369 basehttp 55196 59552 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 16:59:54,645 basehttp 55196 59552 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 16:59:54,659 basehttp 55196 59552 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:59:54,659 basehttp 55196 56788 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:59:54,660 basehttp 55196 54976 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-21 16:59:54,662 basehttp 55196 54976 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:59:54,666 basehttp 55196 54976 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:59:54,671 basehttp 55196 54976 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:59:54,677 basehttp 55196 54976 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-21 16:59:54,768 basehttp 55196 54976 "GET /docs/?format=openapi HTTP/1.1" 200 2675
+INFO 2025-12-21 17:00:13,613 basehttp 55196 54976 "GET /api/apis/readyMoldview/getlist/ HTTP/1.1" 200 19
+ERROR 2025-12-21 17:00:22,350 basehttp 55196 54976 "GET /api/system/info/ HTTP/1.1" 500 25450
+INFO 2025-12-21 17:01:50,367 autoreload 55196 50628 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 17:01:51,561 autoreload 52436 55564 Watching for file changes with StatReloader
+INFO 2025-12-21 17:01:52,897 basehttp 52436 50120 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:01:52,972 basehttp 52436 50120 "GET /docs/?format=openapi HTTP/1.1" 200 1482
+INFO 2025-12-21 17:01:52,976 basehttp 52436 50136 "GET /static/drf-yasg/swagger-ui-dist/favicon-32x32.png HTTP/1.1" 304 0
+INFO 2025-12-21 17:02:18,908 autoreload 52436 55564 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 17:02:20,027 autoreload 37084 30168 Watching for file changes with StatReloader
+INFO 2025-12-21 17:02:20,440 basehttp 37084 58832 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:02:20,475 basehttp 37084 58832 "GET /docs/?format=openapi HTTP/1.1" 200 931
+INFO 2025-12-21 17:03:23,630 autoreload 37084 30168 E:\PunchMosBoard\config\swagger.py changed, reloading.
+INFO 2025-12-21 17:03:24,783 autoreload 31332 43004 Watching for file changes with StatReloader
+INFO 2025-12-21 17:03:25,200 basehttp 31332 54524 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:03:25,239 basehttp 31332 54524 "GET /docs/?format=openapi HTTP/1.1" 200 883
+INFO 2025-12-21 17:03:46,690 autoreload 31332 43004 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 17:03:47,816 autoreload 58012 59344 Watching for file changes with StatReloader
+INFO 2025-12-21 17:03:48,224 basehttp 58012 43112 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:03:48,260 basehttp 58012 43112 "GET /docs/?format=openapi HTTP/1.1" 200 883
+INFO 2025-12-21 17:03:56,275 autoreload 58624 11116 Watching for file changes with StatReloader
+INFO 2025-12-21 17:03:58,292 basehttp 58624 18048 "GET / HTTP/1.1" 302 0
+INFO 2025-12-21 17:03:58,309 basehttp 58624 18048 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:03:58,358 basehttp 58624 18048 "GET /docs/?format=openapi HTTP/1.1" 200 883
+INFO 2025-12-21 17:04:46,095 autoreload 58624 11116 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 17:04:47,231 autoreload 53880 57660 Watching for file changes with StatReloader
+INFO 2025-12-21 17:04:59,416 autoreload 59252 32952 Watching for file changes with StatReloader
+INFO 2025-12-21 17:05:16,770 autoreload 22512 56732 Watching for file changes with StatReloader
+INFO 2025-12-21 17:05:19,620 basehttp 22512 42660 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:05:19,686 basehttp 22512 42660 "GET /docs/?format=openapi HTTP/1.1" 200 883
+INFO 2025-12-21 17:05:34,554 autoreload 22512 56732 E:\PunchMosBoard\config\swagger.py changed, reloading.
+INFO 2025-12-21 17:05:35,699 autoreload 52404 57072 Watching for file changes with StatReloader
+INFO 2025-12-21 17:05:37,322 autoreload 52404 57072 E:\PunchMosBoard\config\swagger.py changed, reloading.
+INFO 2025-12-21 17:05:38,433 autoreload 57904 53724 Watching for file changes with StatReloader
+INFO 2025-12-21 17:05:38,880 basehttp 57904 59872 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:05:38,914 basehttp 57904 59872 "GET /docs/?format=openapi HTTP/1.1" 200 883
+INFO 2025-12-21 17:05:46,481 autoreload 57904 53724 E:\PunchMosBoard\api\urls.py changed, reloading.
+INFO 2025-12-21 17:05:47,707 autoreload 27572 57824 Watching for file changes with StatReloader
+INFO 2025-12-21 17:05:48,076 basehttp 27572 53700 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:05:48,108 basehttp 27572 53700 "GET /docs/?format=openapi HTTP/1.1" 200 886
+INFO 2025-12-21 17:08:17,763 autoreload 27572 57824 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 17:08:18,979 autoreload 44928 48612 Watching for file changes with StatReloader
+INFO 2025-12-21 17:08:20,164 basehttp 44928 46572 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:08:20,200 basehttp 44928 46572 "GET /docs/?format=openapi HTTP/1.1" 200 983
+INFO 2025-12-21 17:09:09,679 autoreload 44928 48612 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 17:09:10,836 autoreload 55084 56832 Watching for file changes with StatReloader
+INFO 2025-12-21 17:09:12,903 basehttp 55084 59288 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-21 17:09:12,940 basehttp 55084 59288 "GET /docs/?format=openapi HTTP/1.1" 200 983
+INFO 2025-12-21 17:09:24,379 autoreload 55084 56832 E:\PunchMosBoard\api\backViews\order_ReadyViews.py changed, reloading.
+INFO 2025-12-21 17:09:25,500 autoreload 53968 47860 Watching for file changes with StatReloader
+INFO 2025-12-24 10:50:41,635 basehttp 21344 18324 "GET / HTTP/1.1" 302 0
+INFO 2025-12-24 10:50:41,656 basehttp 21344 18324 "GET /docs/ HTTP/1.1" 200 1639
+INFO 2025-12-24 10:50:41,679 basehttp 21344 18324 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui.css HTTP/1.1" 304 0
+INFO 2025-12-24 10:50:41,679 basehttp 21344 3688 "GET /static/drf-yasg/insQ.min.js HTTP/1.1" 304 0
+INFO 2025-12-24 10:50:41,681 basehttp 21344 22832 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-standalone-preset.js HTTP/1.1" 304 0
+INFO 2025-12-24 10:50:41,681 basehttp 21344 20340 "GET /static/drf-yasg/style.css HTTP/1.1" 304 0
+INFO 2025-12-24 10:50:41,681 basehttp 21344 5548 "GET /static/drf-yasg/swagger-ui-dist/swagger-ui-bundle.js HTTP/1.1" 304 0
+INFO 2025-12-24 10:50:41,684 basehttp 21344 256 "GET /static/drf-yasg/immutable.min.js HTTP/1.1" 304 0
+INFO 2025-12-24 10:50:41,686 basehttp 21344 3688 "GET /static/drf-yasg/swagger-ui-init.js HTTP/1.1" 304 0
+INFO 2025-12-24 10:50:41,811 basehttp 21344 3688 "GET /docs/?format=openapi HTTP/1.1" 200 983
+INFO 2025-12-24 10:51:41,899 basehttp 21344 3688 "GET /api/apis/readyMoldview/getlist1/ HTTP/1.1" 200 19
